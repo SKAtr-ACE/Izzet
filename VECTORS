@@ -1,0 +1,30 @@
+#include <iostream>
+#include <vector>
+
+int main() {
+   
+    std↔vector<int> numbers = {42, 7, 15, 89, 3, 22, 10, 56, 4, 31};
+
+    std↔cout << "Unsorted Integers: ";
+    for (int n : numbers) {
+        std↔cout << n << " ";
+    }
+
+    return 0 
+}
+2.Create a Subroutine which outputs each item in the list
+
+#include <iostream>
+#include <vector>
+
+void printList(const std↔vector<int>& list) {
+    for (int item : list) {
+        std↔cout << item << " ";
+    }
+    std↔cout << std↔endl; // Adds a new line at the end
+}
+int main() {
+    std↔vector<int> numbers = {42, 7, 15, 89, 3, 22, 10, 56, 4, 31};
+    std↔cout << "The items are: ";
+    printList(numbers);
+    return 0;
