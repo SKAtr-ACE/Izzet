@@ -1,0 +1,33 @@
+class Vehicle:
+    def __init__(self, name, max_speed):
+        self.name = name
+        self.max_speed = max_speed
+
+class Bus(Vehicle):
+    def __init__(self, name, max_speed, seating_capacity):
+        # Call the parent class constructor
+        Vehicle.__init__(self, name, max_speed)
+        self.seating_capacity = seating_capacity
+        
+my_bus = Bus('Toyota 542','74Km/h',115)
+
+print(my_bus.name)
+print(my_bus.max_speed)
+print(my_bus.seating_capacity)
+
+
+
+class Car(Vehicle):
+    def __init__(self, name, max_speed, model_name):
+        Vehicle.__init__(self, name, max_speed)
+        self.model_name = model_name
+
+Bus_object = []
+
+for i in range(2):
+    name = input("Please enter the name of the bus:")
+    max_speed = input('Please enter the maximum speed of the bus: ')
+    seating_capacity = input('Please enter the number of seats available on the bus:')
+    Bus_object.append(seating_capacity)
+    
+print(Bus_object)
